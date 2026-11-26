@@ -1,4 +1,4 @@
-arr = list(int(input("enter an array with gaps")).split())
+arr = list(map(int, input("Enter numbers separated by spaces: ").split()))
 n = len(arr)
 width = 1
 
